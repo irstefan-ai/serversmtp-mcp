@@ -1,0 +1,23 @@
+{
+  "name": "serversmtp-marketplace",
+  "owner": {
+    "name": "ServerSMTP & SMTPWarden"
+  },
+  "metadata": {
+    "description": "SPF/DKIM/DMARC DNS deliverability doctor and idempotent transactional email & SMS plugin for OpenAI Codex."
+  },
+  "plugins": [
+    {
+      "name": "serversmtp-deliverability",
+      "source": {
+        "source": "local",
+        "path": "."
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

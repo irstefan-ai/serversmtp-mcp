@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "serversmtp": {
+      "type": "http",
+      "url": "https://api.serversmtp.ro/mcp",
+      "headers": {
+        "Authorization": "Bearer ${SERVERSMTP_API_KEY}"
+      }
+    }
+  }
+}

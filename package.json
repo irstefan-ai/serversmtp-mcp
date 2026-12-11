@@ -1,0 +1,47 @@
+{
+  "name": "serversmtp-mcp",
+  "version": "1.1.0",
+  "description": "Official Model Context Protocol (MCP) server & AI agent plugin for ServerSMTP.ro & SMTPWarden.com — free SPF/DKIM/DMARC DNS audit, idempotent transactional email & SMS.",
+  "type": "module",
+  "main": "./src/server.mjs",
+  "bin": {
+    "serversmtp-mcp": "./bin/serversmtp-mcp.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "skills/",
+    "SKILL.md",
+    "GEMINI.md",
+    "gemini-extension.json",
+    "server.json",
+    "glama.json",
+    "LICENSE",
+    "README.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/irstefan-ai/serversmtp-mcp.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "serversmtp",
+    "smtpwarden",
+    "mcp",
+    "model-context-protocol",
+    "email",
+    "spf",
+    "dkim",
+    "dmarc",
+    "deliverability",
+    "sms",
+    "romania",
+    "claude",
+    "gemini",
+    "codex"
+  ],
+  "license": "MIT",
+  "homepage": "https://serversmtp.ro/docs#plugin-agenti"
+}

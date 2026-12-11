@@ -1,0 +1,22 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "serversmtp-marketplace",
+  "description": "Email deliverability DNS doctor (SPF/DKIM/DMARC) and idempotent transactional email & SMS plugin for Claude Code.",
+  "owner": {
+    "name": "ServerSMTP & SMTPWarden",
+    "url": "https://serversmtp.ro"
+  },
+  "plugins": [
+    {
+      "name": "serversmtp-deliverability",
+      "description": "Audit SPF/DKIM/DMARC DNS records for any domain and send idempotent transactional emails & SMS.",
+      "author": {
+        "name": "ServerSMTP & SMTPWarden"
+      },
+      "source": {
+        "source": "url",
+        "url": "https://github.com/irstefan-ai/serversmtp-mcp.git"
+      }
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "serversmtp-deliverability",
+  "displayName": "ServerSMTP & SMTPWarden — Email Deliverability & Transactional Mail",
+  "version": "1.1.0",
+  "description": "Audit SPF/DKIM/DMARC/BIMI DNS records (free, zero API key) and send idempotent transactional emails & SMS via ServerSMTP.ro / SMTPWarden.com.",
+  "author": {
+    "name": "ServerSMTP & SMTPWarden",
+    "url": "https://serversmtp.ro"
+  },
+  "homepage": "https://serversmtp.ro/docs#plugin-agenti",
+  "repository": "https://github.com/irstefan-ai/serversmtp-mcp",
+  "license": "MIT",
+  "keywords": ["email", "smtp", "spf", "dkim", "dmarc", "deliverability", "sms", "mcp"]
+}

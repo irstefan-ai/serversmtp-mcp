@@ -1,0 +1,28 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "serversmtp-deliverability",
+  "version": "1.1.0",
+  "description": "SPF/DKIM/DMARC deliverability doctor, idempotent transactional email, and SMS MCP plugin for ServerSMTP.ro & SMTPWarden.com.",
+  "author": {
+    "name": "ServerSMTP & SMTPWarden",
+    "url": "https://serversmtp.ro"
+  },
+  "homepage": "https://serversmtp.ro/docs#plugin-agenti",
+  "repository": "https://github.com/irstefan-ai/serversmtp-mcp",
+  "license": "MIT",
+  "keywords": ["email", "smtp", "spf", "dkim", "dmarc", "deliverability", "sms", "mcp"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "ServerSMTP & SMTPWarden Deliverability",
+    "shortDescription": "SPF/DKIM/DMARC DNS audit and idempotent transactional email & SMS.",
+    "longDescription": "Audit any domain's SPF (10-lookup limit), DKIM, DMARC, MX, and BIMI records with zero API key, fix Gmail/Yahoo spam issues, and send idempotent transactional emails and SMS.",
+    "developerName": "ServerSMTP & SMTPWarden",
+    "category": "Developer Tools",
+    "capabilities": ["Read", "Write"],
+    "websiteURL": "https://smtpwarden.com",
+    "defaultPrompt": [
+      "Audit SPF, DKIM, and DMARC records for my domain and set up idempotent transactional emails."
+    ]
+  }
+}
