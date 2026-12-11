@@ -1,7 +1,7 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
   "name": "io.github.irstefan-ai/serversmtp",
-  "description": "SPF/DKIM/DMARC deliverability doctor, transactional email & Romanian SMS MCP server for ServerSMTP.ro & SMTPWarden.com.",
+  "description": "SPF/DKIM/DMARC deliverability doctor, transactional email & SMS MCP for ServerSMTP & SMTPWarden.",
   "version": "1.1.0",
   "repository": {
     "url": "https://github.com/irstefan-ai/serversmtp-mcp",
