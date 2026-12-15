@@ -1,5 +1,7 @@
 # `serversmtp-mcp` — Official ServerSMTP.ro & SMTPWarden.com MCP Server & AI Agent Plugin
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/irstefan-ai-serversmtp-mcp-cpesgk?v=0ef9488f95165590e7142bb3fecac827)](https://m8ven.ai/mcp/irstefan-ai-serversmtp-mcp-cpesgk?s=readme)
+
 Connect **[ServerSMTP.ro](https://serversmtp.ro)** and **[SMTPWarden.com](https://smtpwarden.com)** directly to **Google Gemini CLI**, **Anthropic Claude Code / Claude Desktop**, **OpenAI Codex CLI**, **Cursor**, **Windsurf**, or **Antigravity**.
 
 Includes:
