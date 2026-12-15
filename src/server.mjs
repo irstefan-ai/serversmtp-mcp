@@ -6,6 +6,7 @@ export const SERVER_INFO = { name: "serversmtp-mcp", version: "1.0.0" };
 export const MCP_TOOLS = [
   {
     name: "check_dns_health",
+    annotations: { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: true },
     description: "Check public SPF, DKIM, DMARC, MX and BIMI DNS records for any domain using ServerSMTP.",
     inputSchema: {
       type: "object",
@@ -18,11 +19,13 @@ export const MCP_TOOLS = [
   },
   {
     name: "verify_api_key",
+    annotations: { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: true },
     description: "Verify that the configured SERVERSMTP_API_KEY is active and valid.",
     inputSchema: { type: "object", properties: {} },
   },
   {
     name: "send_email",
+    annotations: { readOnlyHint: false, destructiveHint: false, idempotentHint: true, openWorldHint: true },
     description: "Send a transactional email through ServerSMTP POST /v1/send (requires verified sender domain and unique idempotency_key).",
     inputSchema: {
       type: "object",
@@ -45,6 +48,7 @@ export const MCP_TOOLS = [
   },
   {
     name: "send_sms",
+    annotations: { readOnlyHint: false, destructiveHint: false, idempotentHint: true, openWorldHint: true },
     description: "Send an SMS to a Romanian mobile number (+407...) via ServerSMTP POST /v1/sms/send.",
     inputSchema: {
       type: "object",
@@ -60,6 +64,7 @@ export const MCP_TOOLS = [
   },
   {
     name: "trigger_event",
+    annotations: { readOnlyHint: false, destructiveHint: true, idempotentHint: false, openWorldHint: true },
     description: "Trigger ServerSMTP email/SMS automations for a contact via POST /v1/events (e.g. comanda.expediata, cos.abandonat).",
     inputSchema: {
       type: "object",
@@ -75,11 +80,13 @@ export const MCP_TOOLS = [
   },
   {
     name: "list_audiences",
+    annotations: { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: true },
     description: "List ServerSMTP audiences for the API key's organization.",
     inputSchema: { type: "object", properties: {} },
   },
   {
     name: "upsert_contact",
+    annotations: { readOnlyHint: false, destructiveHint: true, idempotentHint: false, openWorldHint: true },
     description: "Add or update a subscribed contact in a ServerSMTP audience.",
     inputSchema: {
       type: "object",
@@ -97,6 +104,7 @@ export const MCP_TOOLS = [
   },
   {
     name: "list_inbound_emails",
+    annotations: { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: true },
     description: "List received inbound emails on your verified inbound domains.",
     inputSchema: {
       type: "object",
@@ -107,6 +115,7 @@ export const MCP_TOOLS = [
   },
   {
     name: "list_scheduled_sends",
+    annotations: { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: true },
     description: "List upcoming scheduled emails queued via /v1/send/scheduled.",
     inputSchema: { type: "object", properties: {} },
   },
